@@ -1,0 +1,22 @@
+{
+  "name": "tmcart-playwright-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TMCart e-commerce automation using Playwright, TypeScript, POM and POManager",
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:register": "playwright test tests/Register.spec.ts",
+    "test:login": "playwright test tests/Login.spec.ts",
+    "test:business": "playwright test tests/BusinessFlow.spec.ts",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.10.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^5.7.2"
+  }
+}
