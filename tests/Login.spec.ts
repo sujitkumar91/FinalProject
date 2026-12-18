@@ -20,6 +20,8 @@ test.describe('TMCart login validations', () => {
       await po.registerPage().register(testData.registration);
       await po.registerPage().verifyRegistrationSuccess();
       //sample
+      //sample 2
+      //sample 3
     }
     await po.loginPage().verifyLoginSuccess();
   });
